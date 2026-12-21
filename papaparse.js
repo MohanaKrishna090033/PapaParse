@@ -372,7 +372,7 @@ License: MIT
 			if (str.constructor === Date)
 			{
 				// Return empty string for invalid dates
-				if (isNaN(str.getTime()))
+				if (Number.isNaN(str.getTime()))
 					return '';
 				return str.toISOString();
 			}
